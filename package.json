@@ -1,0 +1,13 @@
+{
+  "name": "habitat3-web",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.51.1",
+    "three": "0.160.1"
+  }
+}
