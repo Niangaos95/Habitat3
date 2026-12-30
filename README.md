@@ -1,12 +1,14 @@
 # 栖居 Habitat3 · 3.0 自由创造
 
-**[在线体验](https://niangaos95.github.io/Habitat3/)** · [下载离线版](https://github.com/Niangaos95/Habitat3/releases/latest) · [查看网页源码](app.html)
+**[在线体验](https://niangaos95.github.io/Habitat3/)** · [下载 Windows x64 桌面版](https://github.com/Niangaos95/Habitat3/releases/download/v3.0.1/Habitat3-3.0-Windows-x64.zip) · [下载离线网页版](https://github.com/Niangaos95/Habitat3/releases/download/v3.0.1/Habitat3-3.0-Web.zip) · [查看网页源码](app.html)
 
-栖居是一款在浏览器中运行的 3D 家居设计沙盒。你可以从示例户型开始，也可以在空地上画出房间，自由摆放家具，再走进屋内看看白天和夜晚的效果。
+栖居是一款支持 Windows 桌面和浏览器的 3D 家居设计沙盒。你可以从示例户型开始，也可以在空地上画出房间，自由摆放家具，再走进屋内看看白天和夜晚的效果。
 
 ![栖居示例户型，包含餐厨、客厅和卧室](docs/preview.png)
 
-建议使用电脑、鼠标和键盘。浏览器需要支持 WebGL。离线版解压后直接用 Chrome 或 Edge 打开 `index.html`，无需安装开发工具。
+Windows 桌面版请完整解压，双击 Habitat3.exe，保留同目录的运行库和数据文件。操作与本机存档说明见包内《使用说明》。栖居原创内容仅限非商业使用，详见[项目许可](LICENSE)。作品中的第三方组件沿用各自许可。
+
+网页版建议使用电脑、鼠标和键盘。浏览器需要支持 WebGL。离线版解压后直接用 Chrome 或 Edge 打开 `index.html`，无需安装开发工具。
 
 ## 第一次布置房间
 
