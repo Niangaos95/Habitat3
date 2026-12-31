@@ -1,6 +1,6 @@
 {
-  "name": "habitat3-web",
-  "version": "3.0.0",
+  "name": "habitat4-web",
+  "version": "4.0.1",
   "private": true,
   "scripts": {
     "build": "node build.cjs",

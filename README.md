@@ -1,26 +1,21 @@
 # 栖居 4.0 · 庭院与造物
 
-**[下载 Windows 64 位版](https://github.com/Niangaos95/Habitat3/releases/download/v4.0.0/Habitat4-Windows-x64.zip)** · [使用说明](desktop/Guide.txt) · [桌面版 C# 脚本](desktop/studio) · [在线体验 3.0](https://niangaos95.github.io/Habitat3/)
+**[在线玩栖居 4.0](https://niangaos95.github.io/Habitat3/)** · [离线网页版](https://github.com/Niangaos95/Habitat3/releases/download/v4.0.1/Habitat4-Web.zip) · [Windows 64 位版](https://github.com/Niangaos95/Habitat3/releases/download/v4.0.1/Habitat4-Windows-x64.zip)
 
-完整解压 Windows 压缩包，打开 Habitat4 文件夹，双击 **Habitat3.exe**。4.0 沿用了旧版的启动文件名。
+网页版使用 Three.js 和 WebGL，可直接在电脑浏览器运行，无需安装团结引擎。离线版解压后打开 index.html。Windows 版完整解压后双击 Habitat3.exe。
 
-- **布置庭院**　拖出前院和后院，摆放绿植、围栏和户外家具。打开示例户型，按 H 查看坡屋顶，按 F 进入漫游。
-- **自制造型**　在「建模」里组合方块、圆柱和球体，调整尺寸、倾角和颜色。每个模型最多可用 64 个部件。
-- **继续旧方案**　4.0 的空槽位会尝试读取 3.0 同名方案。按 Ctrl+S 保存到独立的 Studio4 目录，旧版存档保留。
+- 选择「示例户型」，按 H 查看坡屋顶，按 F 漫游，Tab 切换区域和庭院。
+- 点击「前院」或「后院」，在空地拖出矩形。用绿植、花箱、围栏和户外家具布置院子。
+- 在「建模」中放下基础形状，从右侧添加部件，调整尺寸、倾角、位置和颜色。每个组合模型最多包含 64 个部件。
+- 网页版会在 4.0 存档为空时尝试读取同一浏览器、同一网址下的 3.0 网页存档。已有方案不会自动加庭院。可先导出设计，再打开示例体验新功能。
 
-![栖居 4.0 庭院预览](docs/garden4.png)
+桌面版和网页版分别保存方案。网页 JSON 供网页版使用。Windows 版沿用 v4.0.0 的构建，桌面源码包包含 6 个 C# 脚本。原创内容仅限非商业使用。
 
-桌面版提供 6 个核心 C# 脚本，不含完整的团结引擎工程。栖居原创内容仅限非商业使用，详见[项目许可](LICENSE)。
+![栖居 4.0 网页版示例庭院](docs/web4.png)
 
-## 栖居 3.0 · 自由创造
+[网页版源码](app.html) · [桌面版使用说明](desktop/Guide.txt) · [桌面版脚本](desktop/studio) · [项目许可](LICENSE) · [旧版下载](https://github.com/Niangaos95/Habitat3/releases/tag/v3.0.1)
 
-**[在线体验](https://niangaos95.github.io/Habitat3/)** · [下载 Windows x64 桌面版](https://github.com/Niangaos95/Habitat3/releases/download/v3.0.1/Habitat3-3.0-Windows-x64.zip) · [下载离线网页版](https://github.com/Niangaos95/Habitat3/releases/download/v3.0.1/Habitat3-3.0-Web.zip) · [查看网页源码](app.html)
-
-栖居是一款支持 Windows 桌面和浏览器的 3D 家居设计沙盒。你可以从示例户型开始，也可以在空地上画出房间，自由摆放家具，再走进屋内看看白天和夜晚的效果。
-
-![栖居示例户型，包含餐厨、客厅和卧室](docs/preview.png)
-
-Windows 桌面版请完整解压，双击 Habitat3.exe，保留同目录的运行库和数据文件。操作与本机存档说明见包内《使用说明》。栖居原创内容仅限非商业使用，详见[项目许可](LICENSE)。作品中的第三方组件沿用各自许可。
+## 网页版操作指南
 
 网页版建议使用电脑、鼠标和键盘。浏览器需要支持 WebGL。离线版解压后直接用 Chrome 或 Edge 打开 `index.html`，无需安装开发工具。
 
@@ -59,4 +54,4 @@ npm ci
 npm run build
 ```
 
-如已安装桌面版 Chrome，可运行 `npm test`。测试通过 Playwright 在离线浏览器中检查示例户型、漫游、建房、家具旋转、撤销、存档及 JSON 导入导出。截图和临时存档保存在 `test-results/`。使用 Edge 时可将环境变量 `BROWSER_CHANNEL` 设为 `msedge`。
+如已安装桌面版 Chrome，可运行 `npm test`。测试通过 Playwright 在离线浏览器中检查新旧存档、庭院绘制、屋顶、组合建模、示例户型、漫游、建房、家具旋转、撤销、存档及 JSON 导入导出。截图和临时存档保存在 `test-results/`。使用 Edge 时可将环境变量 `BROWSER_CHANNEL` 设为 `msedge`。
