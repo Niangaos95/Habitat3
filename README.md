@@ -1,4 +1,18 @@
-# 栖居 Habitat3 · 3.0 自由创造
+# 栖居 4.0 · 庭院与造物
+
+**[下载 Windows 64 位版](https://github.com/Niangaos95/Habitat3/releases/download/v4.0.0/Habitat4-Windows-x64.zip)** · [使用说明](desktop/Guide.txt) · [桌面版 C# 脚本](desktop/studio) · [在线体验 3.0](https://niangaos95.github.io/Habitat3/)
+
+完整解压 Windows 压缩包，打开 Habitat4 文件夹，双击 **Habitat3.exe**。4.0 沿用了旧版的启动文件名。
+
+- **布置庭院**　拖出前院和后院，摆放绿植、围栏和户外家具。打开示例户型，按 H 查看坡屋顶，按 F 进入漫游。
+- **自制造型**　在「建模」里组合方块、圆柱和球体，调整尺寸、倾角和颜色。每个模型最多可用 64 个部件。
+- **继续旧方案**　4.0 的空槽位会尝试读取 3.0 同名方案。按 Ctrl+S 保存到独立的 Studio4 目录，旧版存档保留。
+
+![栖居 4.0 庭院预览](docs/garden4.png)
+
+桌面版提供 6 个核心 C# 脚本，不含完整的团结引擎工程。栖居原创内容仅限非商业使用，详见[项目许可](LICENSE)。
+
+## 栖居 3.0 · 自由创造
 
 **[在线体验](https://niangaos95.github.io/Habitat3/)** · [下载 Windows x64 桌面版](https://github.com/Niangaos95/Habitat3/releases/download/v3.0.1/Habitat3-3.0-Windows-x64.zip) · [下载离线网页版](https://github.com/Niangaos95/Habitat3/releases/download/v3.0.1/Habitat3-3.0-Web.zip) · [查看网页源码](app.html)
 
